@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berufssprachkurs: Verspätete Lieferung</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    header {
+      background: #243447;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 950px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .page {
+      display: none;
+      background: white;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+    }
+
+    .mail, .card, .solution, .phrases {
+      border-left: 5px solid #5b7896;
+      background: #f7f9fb;
+      padding: 18px;
+      margin: 18px 0;
+      border-radius: 8px;
+    }
+
+    .task-box {
+      background: #fff7e6;
+      border-left: 5px solid #d69b2d;
+      padding: 18px;
+      margin: 18px 0;
+      border-radius: 8px;
+    }
+
+    button {
+      background: #243447;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      margin: 6px 6px 6px 0;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    button:hover {
+      background: #3a5068;
+    }
+
+    .secondary {
+      background: #5b7896;
+    }
+
+    .secondary:hover {
+      background: #6d8baa;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .role-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .role-card {
+      background: #f7f9fb;
+      border: 1px solid #d8e0e8;
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .role-card h3 {
+      color: #243447;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 220px;
+      padding: 14px;
+      font-size: 16px;
+      border: 1px solid #bbb;
+      border-radius: 8px;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+
+    .navigation {
+      margin-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .top-buttons {
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Berufssprachkurs B2</h1>
+    <p>Szenario: Verspätete Lieferung eines wichtigen Produkts</p>
+  </header>
+
+  <main>
+    <!-- Seite 1 -->
+    <section id="page1" class="page active">
+      <h2>Schritt 1: Die E-Mail verstehen</h2>
+
+      <div class="mail">
+        <p><strong>Betreff:</strong> Dringende Rückfrage zur Lieferung</p>
+        <p>Sehr geehrte Damen und Herren,</p>
+        <p>
+          die Lieferung der bestellten Bauteile mit der Bestellnummer 45872 ist bis heute nicht eingetroffen.
+          Unsere Produktion kann deshalb nicht wie geplant fortgesetzt werden.
+        </p>
+        <p>
+          Bitte prüfen Sie den Vorgang und informieren Sie uns schnellstmöglich über den aktuellen Stand.
+        </p>
+        <p>Mit freundlichen Grüßen<br />Martin Schuster<br />Produktionsleiter</p>
+      </div>
+
+      <div class="task-box">
+        <h3>Aufgaben</h3>
+        <ol>
+          <li>Notieren Sie die wichtigsten Informationen aus der E-Mail.</li>
+          <li>Welche Fragen müssen geklärt werden?</li>
+          <li>Welche Folgen hat die verspätete Lieferung für das Unternehmen?</li>
+        </ol>
+      </div>
+
+      <button onclick="toggleElement('solution1')">Lösungsvorschläge anzeigen</button>
+
+      <div id="solution1" class="solution hidden">
+        <h3>Mögliche Lösungen</h3>
+        <p><strong>Wichtige Informationen:</strong></p>
+        <ul>
+          <li>Die Lieferung mit der Bestellnummer 45872 ist nicht angekommen.</li>
+          <li>Die Lieferung hätte bereits eintreffen sollen.</li>
+          <li>Die Produktion kann nicht wie geplant weiterlaufen.</li>
+          <li>Der Produktionsleiter bittet um schnelle Klärung.</li>
+        </ul>
+
+        <p><strong>Offene Fragen:</strong></p>
+        <ul>
+          <li>Wo befindet sich die Lieferung aktuell?</li>
+          <li>Warum gibt es eine Verzögerung?</li>
+          <li>Wann kann die Ware geliefert werden?</li>
+          <li>Gibt es eine Expresslieferung, Teillieferung oder Ersatzlösung?</li>
+        </ul>
+
+        <p><strong>Mögliche Folgen:</strong></p>
+        <ul>
+          <li>Die Produktion verzögert sich.</li>
+          <li>Kundentermine können nicht eingehalten werden.</li>
+          <li>Es entstehen zusätzliche Kosten.</li>
+          <li>Das Unternehmen braucht schnell Planungssicherheit.</li>
+        </ul>
+      </div>
+
+      <div class="navigation">
+        <span></span>
+        <button onclick="showPage(2)">Weiter</button>
+      </div>
+    </section>
+
+    <!-- Seite 2 -->
+    <section id="page2" class="page">
+      <h2>Schritt 2: Telefonat mit dem Lieferanten</h2>
+
+      <div class="top-buttons">
+        <button onclick="showConversation(1)">Gespräch 1</button>
+        <button onclick="showConversation(2)">Gespräch 2</button>
+      </div>
+
+      <div id="conversation1">
+        <h3>Gespräch 1: Kooperativer Lieferant</h3>
+        <div class="role-grid">
+          <div class="role-card">
+            <h3>Rolle A: Mitarbeiter/in im Einkauf</h3>
+            <ul>
+              <li>Sie arbeiten für die Firma TechPro GmbH.</li>
+              <li>Sie warten auf eine Lieferung von 500 Bauteilen.</li>
+              <li>Die Lieferung sollte gestern ankommen.</li>
+              <li>Die Produktion kann ohne die Bauteile nicht weiterarbeiten.</li>
+              <li>Ihr Produktionsleiter verlangt eine schnelle Lösung.</li>
+              <li>Finden Sie heraus, warum die Lieferung verspätet ist.</li>
+              <li>Vereinbaren Sie einen neuen Liefertermin.</li>
+              <li>Fragen Sie nach einer Entschädigung.</li>
+            </ul>
+            <button class="secondary" onclick="toggleElement('phrases1A')">Redemittel</button>
+            <div id="phrases1A" class="phrases hidden">
+              <ul>
+                <li>Ich rufe wegen unserer Bestellung Nr. 45872 an.</li>
+                <li>Die Lieferung hätte gestern eintreffen sollen.</li>
+                <li>Könnten Sie bitte prüfen, wo sich die Lieferung aktuell befindet?</li>
+                <li>Wann können wir mit der Lieferung rechnen?</li>
+                <li>Können Sie uns einen verbindlichen Liefertermin nennen?</li>
+                <li>Welche Möglichkeiten der Entschädigung können Sie uns anbieten?</li>
+                <li>Könnten Sie uns die Vereinbarung bitte schriftlich bestätigen?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="role-card">
+            <h3>Rolle B: Lieferant/in</h3>
+            <ul>
+              <li>Sie arbeiten beim Lieferanten.</li>
+              <li>Die Ware wurde rechtzeitig verschickt.</li>
+              <li>Wegen eines Unfalls auf der Autobahn steht der LKW im Stau.</li>
+              <li>Die Lieferung kommt wahrscheinlich morgen Vormittag an.</li>
+              <li>Sie möchten die Kundenbeziehung nicht gefährden.</li>
+              <li>Sie bieten einen Preisnachlass von 5 % an.</li>
+              <li>Sie versprechen, den Kunden regelmäßig zu informieren.</li>
+            </ul>
+            <button class="secondary" onclick="toggleElement('phrases1B')">Redemittel</button>
+            <div id="phrases1B" class="phrases hidden">
+              <ul>
+                <li>Zunächst möchte ich mich für die Unannehmlichkeiten entschuldigen.</li>
+                <li>Die Ware wurde pünktlich versendet.</li>
+                <li>Leider gab es einen Unfall auf der Autobahn.</li>
+                <li>Nach aktuellem Stand wird die Lieferung morgen Vormittag eintreffen.</li>
+                <li>Wir möchten Ihnen einen Preisnachlass von 5 % anbieten.</li>
+                <li>Selbstverständlich halten wir Sie auf dem Laufenden.</li>
+                <li>Vielen Dank für Ihr Verständnis.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="conversation2" class="hidden">
+        <h3>Gespräch 2: Schwieriger Lieferant</h3>
+        <div class="role-grid">
+          <div class="role-card">
+            <h3>Rolle A: Mitarbeiter/in im Einkauf</h3>
+            <ul>
+              <li>Sie arbeiten für die Firma TechPro GmbH.</li>
+              <li>Sie benötigen die Ware dringend.</li>
+              <li>Ihr Unternehmen hat bereits mehrere Beschwerden von Kunden erhalten.</li>
+              <li>Sie sind verärgert, möchten aber professionell bleiben.</li>
+              <li>Finden Sie heraus, wann die Ware kommt.</li>
+              <li>Bestehen Sie auf einem verbindlichen Liefertermin.</li>
+              <li>Fragen Sie nach alternativen Lösungen.</li>
+            </ul>
+            <button class="secondary" onclick="toggleElement('phrases2A')">Redemittel</button>
+            <div id="phrases2A" class="phrases hidden">
+              <ul>
+                <li>Die Situation ist für uns inzwischen sehr kritisch.</li>
+                <li>Wir erhalten bereits Beschwerden von unseren Kunden.</li>
+                <li>Wann genau können wir mit der Lieferung rechnen?</li>
+                <li>Wir benötigen einen verbindlichen Termin.</li>
+                <li>Eine unverbindliche Aussage reicht in diesem Fall leider nicht aus.</li>
+                <li>Welche Alternativen können Sie uns anbieten?</li>
+                <li>Gibt es die Möglichkeit einer Teillieferung?</li>
+                <li>Könnten Sie uns die Lösung bitte schriftlich bestätigen?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="role-card">
+            <h3>Rolle B: Lieferant/in</h3>
+            <ul>
+              <li>Sie arbeiten beim Lieferanten.</li>
+              <li>Wegen eines Produktionsfehlers konnte die Bestellung nicht rechtzeitig fertiggestellt werden.</li>
+              <li>Ein genauer Liefertermin steht noch nicht fest.</li>
+              <li>Sie können nur sagen, dass die Ware wahrscheinlich nächste Woche geliefert wird.</li>
+              <li>Sie können keine Preisreduzierung anbieten.</li>
+              <li>Sie können eine Teillieferung von 200 Bauteilen in zwei Tagen organisieren.</li>
+            </ul>
+            <button class="secondary" onclick="toggleElement('phrases2B')">Redemittel</button>
+            <div id="phrases2B" class="phrases hidden">
+              <ul>
+                <li>Leider ist bei der Produktion ein Fehler aufgetreten.</li>
+                <li>Aufgrund technischer Probleme konnten wir die Bestellung nicht rechtzeitig fertigstellen.</li>
+                <li>Im Moment können wir noch keinen verbindlichen Termin nennen.</li>
+                <li>Nach aktuellem Stand rechnen wir mit einer Lieferung in der nächsten Woche.</li>
+                <li>Wir könnten Ihnen eine Teillieferung von 200 Bauteilen in zwei Tagen anbieten.</li>
+                <li>Einen Preisnachlass können wir in diesem Fall leider nicht anbieten.</li>
+                <li>Ich verstehe Ihren Ärger, kann Ihnen aber momentan keine andere Zusage machen.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="navigation">
+        <button onclick="showPage(1)">Zurück</button>
+        <button onclick="showPage(3)">Weiter</button>
+      </div>
+    </section>
+
+    <!-- Seite 3 -->
+    <section id="page3" class="page">
+      <h2>Schritt 3: Interne E-Mail schreiben</h2>
+
+      <div class="task-box">
+        <p>
+          Nach dem Telefonat informieren Sie Ihren Produktionsleiter Martin Schuster über den aktuellen Stand.
+        </p>
+        <p><strong>Schreiben Sie eine E-Mail mit ca. 100–120 Wörtern.</strong></p>
+        <p>Ihre E-Mail soll folgende Punkte enthalten:</p>
+        <ul>
+          <li>aktueller Stand der Lieferung</li>
+          <li>Grund für die Verzögerung</li>
+          <li>neuer Liefertermin oder mögliche Teillieferung</li>
+          <li>Auswirkungen auf die Produktion</li>
+          <li>vereinbarte Maßnahmen</li>
+        </ul>
+      </div>
+
+      <textarea placeholder="Schreiben Sie hier Ihre E-Mail ..."></textarea>
+
+      <button onclick="toggleElement('criteria')">Bewertungskriterien anzeigen</button>
+      <button onclick="toggleElement('sampleMail')">Musterlösung anzeigen</button>
+
+      <div id="criteria" class="solution hidden">
+        <h3>Bewertungskriterien</h3>
+        <ul>
+          <li>Die E-Mail enthält eine passende Anrede und Grußformel.</li>
+          <li>Alle wichtigen Informationen aus dem Telefonat werden genannt.</li>
+          <li>Der Ton ist sachlich und professionell.</li>
+          <li>Die Sätze sind klar und logisch verbunden.</li>
+          <li>Der Produktionsleiter erhält konkrete Informationen für die weitere Planung.</li>
+        </ul>
+      </div>
+
+      <div id="sampleMail" class="solution hidden">
+        <h3>Musterlösung</h3>
+        <p><strong>Betreff:</strong> Aktueller Stand zur Lieferung der Bauteile</p>
+        <p>Sehr geehrter Herr Schuster,</p>
+        <p>
+          ich habe soeben mit dem Lieferanten telefoniert. Die Lieferung wurde zwar pünktlich verschickt,
+          verspätet sich jedoch wegen eines Unfalls auf der Autobahn. Nach aktuellem Stand soll die Ware
+          morgen Vormittag eintreffen. Der Lieferant hat zugesagt, uns regelmäßig über den aktuellen Stand
+          zu informieren. Außerdem bietet er aufgrund der Verzögerung einen Preisnachlass von 5 % an.
+          Für die Produktion bedeutet das, dass wir erst morgen weiterplanen können.
+        </p>
+        <p>Mit freundlichen Grüßen<br />Ihr Einkaufsteam</p>
+      </div>
+
+      <div class="navigation">
+        <button onclick="showPage(2)">Zurück</button>
+        <span></span>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function showPage(pageNumber) {
+      document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+      document.getElementById('page' + pageNumber).classList.add('active');
+      window.scrollTo(0, 0);
+    }
+
+    function toggleElement(id) {
+      document.getElementById(id).classList.toggle('hidden');
+    }
+
+    function showConversation(number) {
+      document.getElementById('conversation1').classList.add('hidden');
+      document.getElementById('conversation2').classList.add('hidden');
+      document.getElementById('conversation' + number).classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
